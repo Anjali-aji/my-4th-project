@@ -1,0 +1,16 @@
+<div class="container mt-4">
+    <div class="card">
+        <img [src]="singleproduct?.image" alt="product image" class="card-img-top" style="height: 300px; object-fit: contain;">
+        <div class="card-body">
+            <h2 class="card-title">{{singleproduct?.title || 'Loading...'}}</h2>
+            <p class="card-text">{{singleproduct?.description || 'Loading description...'}}</p>
+            <p class="text-primary fw-bold fs-4">${{singleproduct?.price || '0.00'}}</p>
+            <p class="text-muted">Category: {{singleproduct?.category || 'Loading...'}}</p>
+            <p class="text-muted">Product ID: {{singleproduct?.id || 'Loading...'}}</p>
+            <div class="mt-4">
+                <button class="btn btn-success btn-lg me-2">Add to Cart</button>
+                <button class="btn btn-outline-primary btn-lg">Buy Now</button>
+            </div>
+        </div>
+    </div>
+</div>
